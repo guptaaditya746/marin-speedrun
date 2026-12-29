@@ -1,0 +1,27 @@
+# Scaling law extrapolation — working manuscript
+
+## Abstract
+
+An extrapolation can favour a recipe at large budgets even when it loses at small budgets. A hidden point tests whether the ranking is credible. We propose a paired study of development-selected floor against fixed floor fit. The primary question is whether the change improves absolute BPB prediction error on unseen groups.
+
+## Methods
+
+Require the floor below all fitting observations. Fit smaller budgets and forecast the next one. Reserve new families for confirmation. The proposed search varies candidate floor in BPB over 0.6, 0.8, 1. We select the best mean development gain, resolving ties by the listed order. Each independent training family contributes equally to the exploratory estimate.
+
+For BPB = c + a × FLOPs^b, compare the absolute distance between the predicted and observed BPB at the hidden budget.
+
+## Planned results
+
+| Comparison | Independent groups | Reference | Candidate | Signed gain | Interval |
+| --- | --- | --- | --- | --- | --- |
+| absolute BPB prediction error | pending | pending | pending | pending | pending |
+
+Figure 1 will show the held-out paired gain with a zero reference line. Report the study-specific checks alongside the [replay report](REMOTE.md). Keep synthetic controls separate from measured evidence.
+
+## Limitations
+
+Shared checkpoints are correlated. Keep all branches from the same training prefix together. The development search adds selection uncertainty. The group bootstrap conditions on the already selected setting. Report how many groups were available and whether confirmation used genuinely fresh data.
+
+## Reference
+
+[Marin scaling study](https://marin.community/blog/2026/05/11/delphi/)

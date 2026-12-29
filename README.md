@@ -1,5 +1,7 @@
 # Marin Speedrun · scaling track
 
+[Research guide](research/README.md) · [Paper draft](research/manuscript.md) · [Remote runs](research/REMOTE.md)
+
 Which training recipe gives the lowest absolute bits per byte (BPB) at a fixed model FLOP budget?
 
 [Scaling leaderboard](https://marin.community/speedrun/?track=scaling&xAxis=model_flops&yAxis=absolute) · [Run plan](docs/PLAN.md) · [Ideas log](docs/ideas-log.md) · [Notes](NOTES.md)

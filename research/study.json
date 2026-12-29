@@ -1,0 +1,15 @@
+{
+  "project": "marin-speedrun",
+  "title": "Scaling law extrapolation",
+  "parameter": "candidate floor in BPB",
+  "grid": [
+    0.6,
+    0.8,
+    1
+  ],
+  "metric": "absolute BPB prediction error",
+  "direction": "min",
+  "group": "independent training family",
+  "baseline": "fixed floor fit",
+  "candidate": "development-selected floor"
+}
