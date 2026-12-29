@@ -1,5 +1,7 @@
 # Marin Speedrun · scaling track
 
+**Interview prep:** [60-second pitch, questions, bugs to find and CV bullets](docs/interview.md)
+
 [Research guide](research/README.md) · [Paper draft](research/manuscript.md) · [Remote runs](research/REMOTE.md)
 
 **Question.** Which training recipe gives the lowest bits per byte for a fixed compute budget?
