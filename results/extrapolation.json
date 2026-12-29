@@ -63,5 +63,70 @@
       "error": -0.028876658661102006
     },
     "rank_agrees": true
+  },
+  "width256-seed0": {
+    "independent": {
+      "predicted": 1.8292475474785193,
+      "actual": 1.8293798622295427,
+      "error": -0.0001323147510234879
+    },
+    "shared": {
+      "predicted": 1.9054174021936885,
+      "actual": 1.9028702286056371,
+      "error": 0.0025471735880513435
+    },
+    "rank_agrees": true
+  },
+  "width256-seed1": {
+    "independent": {
+      "predicted": 1.832906020048607,
+      "actual": 1.830709038215079,
+      "error": 0.0021969818335279
+    },
+    "shared": {
+      "predicted": 1.9026000032818455,
+      "actual": 1.9014762828598313,
+      "error": 0.0011237204220142516
+    },
+    "rank_agrees": true
+  },
+  "width256-seed2": {
+    "independent": {
+      "predicted": 1.8225429502659998,
+      "actual": 1.8303793266337056,
+      "error": -0.007836376367705844
+    },
+    "shared": {
+      "predicted": 1.8991568763727145,
+      "actual": 1.8958565290264244,
+      "error": 0.0033003473462900335
+    },
+    "rank_agrees": true
+  },
+  "width256-seed3": {
+    "independent": {
+      "predicted": 1.8303046464306694,
+      "actual": 1.8313605047477923,
+      "error": -0.0010558583171229596
+    },
+    "shared": {
+      "predicted": 1.9061451763985153,
+      "actual": 1.9011478275884632,
+      "error": 0.0049973488100520935
+    },
+    "rank_agrees": true
+  },
+  "width256-seed4": {
+    "independent": {
+      "predicted": 1.8312477630798845,
+      "actual": 1.8321839461612222,
+      "error": -0.0009361830813376937
+    },
+    "shared": {
+      "predicted": 1.9106700540420842,
+      "actual": 1.9057153519974874,
+      "error": 0.004954702044596804
+    },
+    "rank_agrees": true
   }
 }
