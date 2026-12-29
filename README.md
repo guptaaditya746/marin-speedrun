@@ -55,7 +55,7 @@ Parameters: width 128 has 676,992 (independent) vs 280,448 (shared). Width 256 h
 
 ## Open work
 
-- **Question for the owner:** the leaderboard is scored on Paloma `c4_en` validation, which is gated on Hugging Face (accept the terms with a login). Reproducing the 1.3160 BPB baseline entry needs it. May I use your Hugging Face login for that one dataset, or should I use an ungated stand-in that is not leaderboard-comparable?
+- **Waiting on the owner:** the leaderboard is scored on Paloma `c4_en` validation, which is gated on Hugging Face. A login is now available, but the account has not accepted Paloma's terms yet (the data file returns 403). Once the terms are accepted at huggingface.co/datasets/allenai/paloma, the 1.3160 BPB baseline entry can be reproduced (To-try idea 1).
 - Compare recipes at matched FLOP budgets, holding out the largest run for extrapolation.
 - Repeat on a fresh corpus that the study has not seen.
 
