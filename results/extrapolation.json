@@ -1,0 +1,67 @@
+{
+  "width128-seed0": {
+    "independent": {
+      "predicted": 1.993283664068986,
+      "actual": 1.9973430659191256,
+      "error": -0.004059401850139643
+    },
+    "shared": {
+      "predicted": 2.1111329976014392,
+      "actual": 2.121332767215555,
+      "error": -0.010199769614115617
+    },
+    "rank_agrees": true
+  },
+  "width128-seed1": {
+    "independent": {
+      "predicted": 1.9872196570576588,
+      "actual": 1.987428127767829,
+      "error": -0.00020847071017016106
+    },
+    "shared": {
+      "predicted": 2.0948885257957817,
+      "actual": 2.1227127539613027,
+      "error": -0.027824228165520992
+    },
+    "rank_agrees": true
+  },
+  "width128-seed2": {
+    "independent": {
+      "predicted": 1.9953236690705556,
+      "actual": 1.994091875215584,
+      "error": 0.001231793854971519
+    },
+    "shared": {
+      "predicted": 2.100537669820523,
+      "actual": 2.125638560373489,
+      "error": -0.025100890552965716
+    },
+    "rank_agrees": true
+  },
+  "width128-seed3": {
+    "independent": {
+      "predicted": 1.9977117253395318,
+      "actual": 1.9962081992143987,
+      "error": 0.0015035261251330478
+    },
+    "shared": {
+      "predicted": 2.0889975336407365,
+      "actual": 2.1232983340137412,
+      "error": -0.03430080037300476
+    },
+    "rank_agrees": true
+  },
+  "width128-seed4": {
+    "independent": {
+      "predicted": 1.985613203340134,
+      "actual": 1.9839390757032969,
+      "error": 0.0016741276368370528
+    },
+    "shared": {
+      "predicted": 2.0891944486008676,
+      "actual": 2.1180711072619696,
+      "error": -0.028876658661102006
+    },
+    "rank_agrees": true
+  }
+}
