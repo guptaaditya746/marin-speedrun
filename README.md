@@ -49,12 +49,13 @@ Parameters: width 128 has 676,992 (independent) vs 280,448 (shared). Width 256 h
 
 ## What this teaches
 
-- **Fewer parameters is not less compute.** The shared model does the same forward computation per token but has less capacity. It ran only about 9% faster.
+- **Fewer parameters is not less compute.** The shared model does the same forward computation per token but has less capacity. It took only 8-9% less time (median time ratio 0.910-0.920).
 - **Paired seeds give tight intervals** from only five seed pairs (10 runs).
 - **Scaling-law fits can be biased.** The fit was close in three groups but too optimistic for the shared model at width 128.
 
 ## Open work
 
+- **Question for the owner:** the leaderboard is scored on Paloma `c4_en` validation, which is gated on Hugging Face (accept the terms with a login). Reproducing the 1.3160 BPB baseline entry needs it. May I use your Hugging Face login for that one dataset, or should I use an ungated stand-in that is not leaderboard-comparable?
 - Compare recipes at matched FLOP budgets, holding out the largest run for extrapolation.
 - Repeat on a fresh corpus that the study has not seen.
 

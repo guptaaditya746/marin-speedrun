@@ -128,11 +128,15 @@ So far we trained small byte models on WikiText-2. Those numbers cannot be compa
 
 ## Tried: worked
 
-No measured runs yet. Record compute, scores, uncertainty and artifact links.
+| Idea | Result | Evidence |
+|---|---|---|
+| Predict the largest budget from the three smaller ones (a small version of idea 2) | Kept the winner in 10 of 10 seed pairs. Too optimistic for the shared model at width 128 | [extrapolation.json](../results/extrapolation.json) |
 
 ## Tried: did not work (and why)
 
-Record unstable fits, divergence and ranking reversals here.
+| Idea | Result | Why |
+|---|---|---|
+| Share one block three times (depth sharing) | Worse in all 40 seed pairs: +0.1304 bits per byte at width 128 after 4,000 steps, +0.0706 at width 256 after 8,000 steps | Same compute per token, less capacity. It saved 59-62% of the parameters but only 8-9% of the time ([paired.json](../results/paired.json)) |
 
 ## First depth-sharing ladder
 
