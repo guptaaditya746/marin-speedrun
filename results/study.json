@@ -1,0 +1,842 @@
+[
+  {
+    "config": {
+      "steps": 500,
+      "seed": 0,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 4096000,
+    "validation": 2.785435484922971,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.790309469601907,
+    "elapsed": 12.003310929983854
+  },
+  {
+    "config": {
+      "steps": 500,
+      "seed": 0,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 4096000,
+    "validation": 2.8626474399931308,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.8727892924254435,
+    "elapsed": 8.919058095023502
+  },
+  {
+    "config": {
+      "steps": 500,
+      "seed": 1,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 4096000,
+    "validation": 2.744962807695426,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.7572693540042916,
+    "elapsed": 9.175141152983997
+  },
+  {
+    "config": {
+      "steps": 500,
+      "seed": 1,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 4096000,
+    "validation": 2.894630021678182,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.901329584764316,
+    "elapsed": 8.413386999978684
+  },
+  {
+    "config": {
+      "steps": 500,
+      "seed": 2,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 4096000,
+    "validation": 2.7747980140018047,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.785192937720596,
+    "elapsed": 9.196528558037244
+  },
+  {
+    "config": {
+      "steps": 500,
+      "seed": 2,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 4096000,
+    "validation": 2.906353735022198,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.9080823906324422,
+    "elapsed": 8.73853012197651
+  },
+  {
+    "config": {
+      "steps": 500,
+      "seed": 3,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 4096000,
+    "validation": 2.7742014061859614,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.7868722054275903,
+    "elapsed": 9.835277764010243
+  },
+  {
+    "config": {
+      "steps": 500,
+      "seed": 3,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 4096000,
+    "validation": 2.87943071094288,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.887036685424785,
+    "elapsed": 8.431646451994311
+  },
+  {
+    "config": {
+      "steps": 500,
+      "seed": 4,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 4096000,
+    "validation": 2.7773154960451345,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.7845832085980566,
+    "elapsed": 9.189269845956005
+  },
+  {
+    "config": {
+      "steps": 500,
+      "seed": 4,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 4096000,
+    "validation": 2.9131993324571415,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.917121401530091,
+    "elapsed": 8.416332841967233
+  },
+  {
+    "config": {
+      "steps": 1000,
+      "seed": 0,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 8192000,
+    "validation": 2.3099885866994825,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.324786030602957,
+    "elapsed": 18.540431472007185
+  },
+  {
+    "config": {
+      "steps": 1000,
+      "seed": 0,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 8192000,
+    "validation": 2.470131091963641,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.4883062241640346,
+    "elapsed": 17.19235219300026
+  },
+  {
+    "config": {
+      "steps": 1000,
+      "seed": 1,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 8192000,
+    "validation": 2.3028139864534385,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.3148334031515034,
+    "elapsed": 18.47622692899313
+  },
+  {
+    "config": {
+      "steps": 1000,
+      "seed": 1,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 8192000,
+    "validation": 2.496350019070327,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.508922271349902,
+    "elapsed": 16.14460911898641
+  },
+  {
+    "config": {
+      "steps": 1000,
+      "seed": 2,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 8192000,
+    "validation": 2.3186718187588946,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.3313977109804953,
+    "elapsed": 17.841912286006846
+  },
+  {
+    "config": {
+      "steps": 1000,
+      "seed": 2,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 8192000,
+    "validation": 2.5043675062882493,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.516528809661584,
+    "elapsed": 16.175661264976952
+  },
+  {
+    "config": {
+      "steps": 1000,
+      "seed": 3,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 8192000,
+    "validation": 2.3033418012089366,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.3179461205744682,
+    "elapsed": 17.646256975014694
+  },
+  {
+    "config": {
+      "steps": 1000,
+      "seed": 3,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 8192000,
+    "validation": 2.4987834015973847,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.5093971565318802,
+    "elapsed": 16.120758574979845
+  },
+  {
+    "config": {
+      "steps": 1000,
+      "seed": 4,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 8192000,
+    "validation": 2.2981090570737845,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.3051539533311876,
+    "elapsed": 17.65853261598386
+  },
+  {
+    "config": {
+      "steps": 1000,
+      "seed": 4,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 8192000,
+    "validation": 2.508908020253678,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.5154573168171215,
+    "elapsed": 16.29295589099638
+  },
+  {
+    "config": {
+      "steps": 2000,
+      "seed": 0,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 16384000,
+    "validation": 2.0835627639142413,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.1009295947805735,
+    "elapsed": 35.98415252898121
+  },
+  {
+    "config": {
+      "steps": 2000,
+      "seed": 0,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 16384000,
+    "validation": 2.232038826057121,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.253964206267977,
+    "elapsed": 33.49911785603035
+  },
+  {
+    "config": {
+      "steps": 2000,
+      "seed": 1,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 16384000,
+    "validation": 2.083062466382881,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.0957270754589046,
+    "elapsed": 36.77703706303146
+  },
+  {
+    "config": {
+      "steps": 2000,
+      "seed": 1,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 16384000,
+    "validation": 2.243065665699841,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.25683389749993,
+    "elapsed": 33.64387273398461
+  },
+  {
+    "config": {
+      "steps": 2000,
+      "seed": 2,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 16384000,
+    "validation": 2.0869205531896866,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.1066413384243634,
+    "elapsed": 36.97301575099118
+  },
+  {
+    "config": {
+      "steps": 2000,
+      "seed": 2,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 16384000,
+    "validation": 2.2433532206920836,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.2637396940086933,
+    "elapsed": 32.737015141989104
+  },
+  {
+    "config": {
+      "steps": 2000,
+      "seed": 3,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 16384000,
+    "validation": 2.080118295382761,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.0994862341745617,
+    "elapsed": 34.76432219200069
+  },
+  {
+    "config": {
+      "steps": 2000,
+      "seed": 3,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 16384000,
+    "validation": 2.2390096268618924,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.2572946840918493,
+    "elapsed": 31.955193431989755
+  },
+  {
+    "config": {
+      "steps": 2000,
+      "seed": 4,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 16384000,
+    "validation": 2.064853115292178,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.085891145247937,
+    "elapsed": 35.01167429599445
+  },
+  {
+    "config": {
+      "steps": 2000,
+      "seed": 4,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 16384000,
+    "validation": 2.2460397616812116,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.2563458908578973,
+    "elapsed": 32.14244760101428
+  },
+  {
+    "config": {
+      "steps": 4000,
+      "seed": 0,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 32768000,
+    "validation": 1.9829752709041104,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 1.9973430659191256,
+    "elapsed": 68.97372942196671
+  },
+  {
+    "config": {
+      "steps": 4000,
+      "seed": 0,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 32768000,
+    "validation": 2.0980304604527733,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.121332767215555,
+    "elapsed": 62.6492527150549
+  },
+  {
+    "config": {
+      "steps": 4000,
+      "seed": 1,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 32768000,
+    "validation": 1.966835731016541,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 1.987428127767829,
+    "elapsed": 69.46166925801663
+  },
+  {
+    "config": {
+      "steps": 4000,
+      "seed": 1,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 32768000,
+    "validation": 2.1009689560254152,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.1227127539613027,
+    "elapsed": 63.90263391699409
+  },
+  {
+    "config": {
+      "steps": 4000,
+      "seed": 2,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 32768000,
+    "validation": 1.9814730024488239,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 1.994091875215584,
+    "elapsed": 69.7485286470037
+  },
+  {
+    "config": {
+      "steps": 4000,
+      "seed": 2,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 32768000,
+    "validation": 2.105146070649571,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.125638560373489,
+    "elapsed": 66.66623965499457
+  },
+  {
+    "config": {
+      "steps": 4000,
+      "seed": 3,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 32768000,
+    "validation": 1.9744394279764874,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 1.9962081992143987,
+    "elapsed": 70.6297560199746
+  },
+  {
+    "config": {
+      "steps": 4000,
+      "seed": 3,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 32768000,
+    "validation": 2.101128727908067,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.1232983340137412,
+    "elapsed": 62.87285412097117
+  },
+  {
+    "config": {
+      "steps": 4000,
+      "seed": 4,
+      "shared": false,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 676992,
+    "tokens": 32768000,
+    "validation": 1.9661331818877663,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 1.9839390757032969,
+    "elapsed": 68.71212537202518
+  },
+  {
+    "config": {
+      "steps": 4000,
+      "seed": 4,
+      "shared": true,
+      "width": 128,
+      "hashes": {
+        "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "code": "29cbb8cbe7467ccc22b05ddcfb80d3fe78cebef9537b9741343f5737e3b13401"
+    },
+    "params": 280448,
+    "tokens": 32768000,
+    "validation": 2.103047538343743,
+    "device": "NVIDIA A100-SXM4-40GB MIG 3g.20gb",
+    "torch": "2.4.0+cu124",
+    "test_bpb": 2.1180711072619696,
+    "elapsed": 64.27407219202723
+  }
+]
