@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "metrics": {
+    "slope": -0.3010299956639813,
+    "floor": 1.2,
+    "target_flops": 1e+22,
+    "projected_bpb": 1.2374999999999998
+  }
+}
