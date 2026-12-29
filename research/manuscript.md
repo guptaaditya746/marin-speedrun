@@ -33,3 +33,7 @@ At width 128 after 4,000 updates on WikiText-2 raw, the independent model averag
 Test the width interaction and extrapolate the final point from the first three log budgets. Compare predicted and observed rankings under each seed.
 
 ![Five-seed budget ladder](../docs/figures/study.png)
+
+## Width replication
+
+Sharing at width 256 changed error by +0.0706 bits per byte at 8,000 steps. Its parameter count was 37.7% of the independent model's. The fit from the first three budgets gave a valid decaying curve for 10 of 10 pairs and preserved the final ranking for 10 pairs. This retrospective diagnostic used already inspected test data.
