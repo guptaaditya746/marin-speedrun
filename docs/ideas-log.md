@@ -130,6 +130,7 @@ So far we trained small byte models on WikiText-2. Those numbers cannot be compa
 
 | Idea | Result | Evidence |
 |---|---|---|
+| Reproduce one leaderboard entry end to end (To-try idea 1, **preliminary, 1 seed**) | PyTorch port of `nano_arch_ablations/00_baseline`: 1.3171 BPB on Paloma c4_en val at 1.53e17 model FLOPs, against 1.3160 on the leaderboard (+0.0011). The 3-seed rule is not evaluated yet | [leaderboard_baseline.json](../results/leaderboard_baseline.json), [findings](findings.md) |
 | Predict the largest budget from the three smaller ones (a small version of idea 2) | Kept the winner in 10 of 10 seed pairs. Too optimistic for the shared model at width 128 | [extrapolation.json](../results/extrapolation.json) |
 
 ## Tried: did not work (and why)

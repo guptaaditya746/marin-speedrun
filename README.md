@@ -55,7 +55,7 @@ Parameters: width 128 has 676,992 (independent) vs 280,448 (shared). Width 256 h
 
 ## Open work
 
-- **Waiting on the owner:** the leaderboard is scored on Paloma `c4_en` validation, which is gated on Hugging Face. A login is now available, but the account has not accepted Paloma's terms yet (the data file returns 403). Once the terms are accepted at huggingface.co/datasets/allenai/paloma, the 1.3160 BPB baseline entry can be reproduced (To-try idea 1).
+- **Leaderboard baseline, preliminary (1 seed):** our PyTorch port of `nano_arch_ablations/00_baseline` scored 1.3171 BPB on Paloma `c4_en` validation against the official 1.3160, at the same model FLOPs (`results/leaderboard_baseline.json`, chart `docs/figures/leaderboard_baseline.png`). The 3-seed rule (mean within 0.015) needs seeds 1 and 2, about 2 hours each.
 - Compare recipes at matched FLOP budgets, holding out the largest run for extrapolation.
 - Repeat on a fresh corpus that the study has not seen.
 

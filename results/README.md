@@ -6,6 +6,7 @@
 | [study.md](study.md) | The same runs as a paired table. |
 | [paired.json](paired.json) | Shared minus independent per width and budget, over 5 seeds. |
 | [extrapolation.json](extrapolation.json) | Prediction of the largest budget from the three smaller ones, per seed. |
+| [leaderboard_baseline.json](leaderboard_baseline.json) | PyTorch port of Marin's `nano_arch_ablations/00_baseline`: settings, data revisions and checksums, Paloma c4_en BPB with learning curve, GPU, and the public leaderboard points. One seed (preliminary). |
 | [demo.json](demo.json) | Output of the tiny made-up CPU demo. CI runs the demo but does not compare it with this file. |
 
 None of these is an official competition score. The main [README](../README.md) explains each result and its limits.
